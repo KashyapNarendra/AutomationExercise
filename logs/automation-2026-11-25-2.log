@@ -1,0 +1,299 @@
+23:45:36.661 [main] INFO  testCase.Account_Creation - Clicked on Mrs Radio Button
+23:45:36.741 [main] INFO  testCase.Account_Creation - Entered Password in SignUp Form
+23:45:37.042 [main] INFO  testCase.Account_Creation - Selected Day in SignUp Form
+23:45:37.115 [main] INFO  testCase.Account_Creation - Selected Month in SignUp Form
+23:45:37.580 [main] INFO  testCase.Account_Creation - Selected Year in SignUp Form
+23:45:42.680 [main] INFO  testCase.Account_Creation - Clicked on Newsletter Checkbox
+23:45:42.763 [main] INFO  testCase.Account_Creation - Clicked on Offers Checkbox
+23:45:42.810 [main] INFO  testCase.Account_Creation - Entered First Name in SignUp Form
+23:45:42.856 [main] INFO  testCase.Account_Creation - Entered Last Name in SignUp Form
+23:45:42.906 [main] INFO  testCase.Account_Creation - Entered Company in SignUp Form
+23:45:42.959 [main] INFO  testCase.Account_Creation - Entered Address1 in SignUp Form
+23:45:42.991 [main] INFO  testCase.Account_Creation - Entered Address2 in SignUp Form
+23:45:48.255 [main] INFO  testCase.Account_Creation - Selected Country in SignUp Form
+23:45:48.298 [main] INFO  testCase.Account_Creation - Entered State in SignUp Form
+23:45:48.332 [main] INFO  testCase.Account_Creation - Entered City in SignUp Form
+23:45:48.370 [main] INFO  testCase.Account_Creation - Entered Zipcode in SignUp Form
+23:45:48.410 [main] INFO  testCase.Account_Creation - Entered Mobile Number in SignUp Form
+23:45:51.246 [main] INFO  testCase.Account_Creation - Clicked on Create Account button
+23:45:51.295 [main] INFO  testCase.Account_Creation - Account Created Text: ACCOUNT CREATED!
+23:45:51.295 [main] INFO  testCase.Account_Creation - ********** Finished_Account_Creation **********
+23:45:51.325 [main] INFO  testCase.Account_Creation - Account Created Text Verified
+23:45:53.150 [main] INFO  testCase.Account_Creation - Clicked on Continue button
+23:45:53.151 [main] INFO  testCase.Account_Creation - ********** Finished verify_Account_Created Test **********
+23:45:54.283 [main] INFO  testCase.Account_Creation - Browser Closed
+23:56:01.904 [main] INFO  testCase.Account_Creation - Navigated to Automation Exercise Website
+23:56:01.935 [main] INFO  testCase.Account_Creation - ********** Starting verify_Account_Created Test **********
+23:56:02.018 [main] INFO  testCase.Account_Creation - Browser Launched
+23:56:03.476 [main] INFO  testCase.Account_Creation - Clicked on SignUp/Login button
+23:56:03.510 [main] INFO  testCase.Account_Creation - SignUp/Login Page Opened
+23:56:03.511 [main] INFO  testCase.Account_Creation - Providing User details for SignUp
+23:56:03.757 [main] INFO  testCase.Account_Creation - Entered Name in SignUp Form
+23:56:03.853 [main] INFO  testCase.Account_Creation - Entered Email in SignUp Form
+23:56:05.511 [main] INFO  testCase.Account_Creation - Clicked on SignUp button
+23:56:05.543 [main] INFO  testCase.Account_Creation - SignUp Form Opened
+23:56:05.764 [main] INFO  testCase.Account_Creation - Clicked on Mrs Radio Button
+23:56:05.852 [main] INFO  testCase.Account_Creation - Entered Password in SignUp Form
+23:56:06.216 [main] INFO  testCase.Account_Creation - Selected Day in SignUp Form
+23:56:06.329 [main] INFO  testCase.Account_Creation - Selected Month in SignUp Form
+23:56:06.734 [main] INFO  testCase.Account_Creation - Selected Year in SignUp Form
+23:56:12.874 [main] ERROR testCase.Account_Creation - Error occurred in verify_Account_Created Test: element click intercepted: Element <input type="checkbox" name="newsletter" id="newsletter" value="1"> is not clickable at point (295, 7). Other element would receive the click: <form action="/signup" method="POST">...</form>
+  (Session info: chrome=158.0.8127.37)
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d710bd93008c9c9de0584ad354820c52, clickElement {id=f.DB4CCA347BBEA99399E10B13245DE9A1.d.49BC53172A7453315DE2774096FB33F6.e.1829}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\NAREND~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52002}, goog:processID: 24952, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52002/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (d710bd93008c9c9de0584ad354820c52)] -> xpath: //input[@id="newsletter"]]
+Session ID: d710bd93008c9c9de0584ad354820c52
+23:56:12.875 [main] DEBUG testCase.Account_Creation - Debug logs: 
+org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <input type="checkbox" name="newsletter" id="newsletter" value="1"> is not clickable at point (295, 7). Other element would receive the click: <form action="/signup" method="POST">...</form>
+  (Session info: chrome=158.0.8127.37)
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d710bd93008c9c9de0584ad354820c52, clickElement {id=f.DB4CCA347BBEA99399E10B13245DE9A1.d.49BC53172A7453315DE2774096FB33F6.e.1829}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\NAREND~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52002}, goog:processID: 24952, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52002/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (d710bd93008c9c9de0584ad354820c52)] -> xpath: //input[@id="newsletter"]]
+Session ID: d710bd93008c9c9de0584ad354820c52
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy30.click(Unknown Source)
+	at pageObject.SignUpForm.clickNewsletterCheckbox(SignUpForm.java:75)
+	at testCase.Account_Creation.verify_Account_Created(Account_Creation.java:56)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+23:56:13.217 [main] INFO  testCase.Account_Creation - Browser Closed
+23:56:17.235 [main] INFO  testCase.Account_Creation - Navigated to Automation Exercise Website
+23:56:17.245 [main] INFO  testCase.Account_Creation - ********** Starting verify_Account_Created Test **********
+23:56:17.247 [main] INFO  testCase.Account_Creation - Browser Launched
+23:56:19.182 [main] INFO  testCase.Account_Creation - Clicked on SignUp/Login button
+23:56:19.184 [main] INFO  testCase.Account_Creation - SignUp/Login Page Opened
+23:56:19.184 [main] INFO  testCase.Account_Creation - Providing User details for SignUp
+23:56:19.389 [main] INFO  testCase.Account_Creation - Entered Name in SignUp Form
+23:56:19.478 [main] INFO  testCase.Account_Creation - Entered Email in SignUp Form
+23:56:21.028 [main] INFO  testCase.Account_Creation - Clicked on SignUp button
+23:56:21.031 [main] INFO  testCase.Account_Creation - SignUp Form Opened
+23:56:21.213 [main] INFO  testCase.Account_Creation - Clicked on Mrs Radio Button
+23:56:21.324 [main] INFO  testCase.Account_Creation - Entered Password in SignUp Form
+23:56:21.770 [main] INFO  testCase.Account_Creation - Selected Day in SignUp Form
+23:56:21.895 [main] INFO  testCase.Account_Creation - Selected Month in SignUp Form
+23:56:22.319 [main] INFO  testCase.Account_Creation - Selected Year in SignUp Form
+23:56:27.427 [main] INFO  testCase.Account_Creation - Clicked on Newsletter Checkbox
+23:56:27.529 [main] INFO  testCase.Account_Creation - Clicked on Offers Checkbox
+23:56:27.669 [main] INFO  testCase.Account_Creation - Entered First Name in SignUp Form
+23:56:27.843 [main] INFO  testCase.Account_Creation - Entered Last Name in SignUp Form
+23:56:28.038 [main] INFO  testCase.Account_Creation - Entered Company in SignUp Form
+23:56:28.212 [main] INFO  testCase.Account_Creation - Entered Address1 in SignUp Form
+23:56:28.386 [main] INFO  testCase.Account_Creation - Entered Address2 in SignUp Form
+23:56:33.762 [main] INFO  testCase.Account_Creation - Selected Country in SignUp Form
+23:56:33.887 [main] INFO  testCase.Account_Creation - Entered State in SignUp Form
+23:56:34.074 [main] INFO  testCase.Account_Creation - Entered City in SignUp Form
+23:56:34.205 [main] INFO  testCase.Account_Creation - Entered Zipcode in SignUp Form
+23:56:34.356 [main] INFO  testCase.Account_Creation - Entered Mobile Number in SignUp Form
+23:56:37.741 [main] INFO  testCase.Account_Creation - Clicked on Create Account button
+23:56:37.806 [main] INFO  testCase.Account_Creation - Account Created Text: ACCOUNT CREATED!
+23:56:37.807 [main] INFO  testCase.Account_Creation - ********** Finished_Account_Creation **********
+23:56:37.834 [main] INFO  testCase.Account_Creation - Account Created Text Verified
+23:56:38.079 [main] INFO  testCase.Account_Creation - Clicked on Continue button
+23:56:38.079 [main] INFO  testCase.Account_Creation - ********** Finished verify_Account_Created Test **********
+23:56:38.471 [main] INFO  testCase.Account_Creation - Browser Closed
+23:56:46.364 [main] INFO  testCase.Account_Creation - Navigated to Automation Exercise Website
+23:56:46.370 [main] INFO  testCase.Account_Creation - ********** Starting verify_Account_Created Test **********
+23:56:46.374 [main] INFO  testCase.Account_Creation - Browser Launched
+23:56:48.003 [main] INFO  testCase.Account_Creation - Clicked on SignUp/Login button
+23:56:48.003 [main] INFO  testCase.Account_Creation - SignUp/Login Page Opened
+23:56:48.003 [main] INFO  testCase.Account_Creation - Providing User details for SignUp
+23:56:48.063 [main] INFO  testCase.Account_Creation - Entered Name in SignUp Form
+23:56:48.138 [main] INFO  testCase.Account_Creation - Entered Email in SignUp Form
+23:56:49.166 [main] INFO  testCase.Account_Creation - Clicked on SignUp button
+23:56:49.169 [main] INFO  testCase.Account_Creation - SignUp Form Opened
+23:56:49.261 [main] INFO  testCase.Account_Creation - Clicked on Mrs Radio Button
+23:56:49.318 [main] INFO  testCase.Account_Creation - Entered Password in SignUp Form
+23:56:49.719 [main] INFO  testCase.Account_Creation - Selected Day in SignUp Form
+23:56:49.965 [main] INFO  testCase.Account_Creation - Selected Month in SignUp Form
+23:56:50.536 [main] INFO  testCase.Account_Creation - Selected Year in SignUp Form
+23:56:55.636 [main] INFO  testCase.Account_Creation - Clicked on Newsletter Checkbox
+23:56:55.720 [main] INFO  testCase.Account_Creation - Clicked on Offers Checkbox
+23:56:55.768 [main] INFO  testCase.Account_Creation - Entered First Name in SignUp Form
+23:56:55.818 [main] INFO  testCase.Account_Creation - Entered Last Name in SignUp Form
+23:56:55.880 [main] INFO  testCase.Account_Creation - Entered Company in SignUp Form
+23:56:55.934 [main] INFO  testCase.Account_Creation - Entered Address1 in SignUp Form
+23:56:55.972 [main] INFO  testCase.Account_Creation - Entered Address2 in SignUp Form
+23:57:01.275 [main] INFO  testCase.Account_Creation - Selected Country in SignUp Form
+23:57:01.334 [main] INFO  testCase.Account_Creation - Entered State in SignUp Form
+23:57:01.379 [main] INFO  testCase.Account_Creation - Entered City in SignUp Form
+23:57:01.418 [main] INFO  testCase.Account_Creation - Entered Zipcode in SignUp Form
+23:57:01.452 [main] INFO  testCase.Account_Creation - Entered Mobile Number in SignUp Form
+23:57:07.463 [main] INFO  testCase.Account_Creation - Clicked on Create Account button
+23:57:07.504 [main] INFO  testCase.Account_Creation - Account Created Text: ACCOUNT CREATED!
+23:57:07.504 [main] INFO  testCase.Account_Creation - ********** Finished_Account_Creation **********
+23:57:07.517 [main] INFO  testCase.Account_Creation - Account Created Text Verified
+23:57:11.576 [main] INFO  testCase.Account_Creation - Clicked on Continue button
+23:57:11.577 [main] INFO  testCase.Account_Creation - ********** Finished verify_Account_Created Test **********
+23:57:12.529 [main] INFO  testCase.Account_Creation - Browser Closed
+23:58:48.751 [TestNG-tests-2] INFO  testCase.Account_Creation - Navigated to Automation Exercise Website
+23:58:48.791 [TestNG-tests-2] INFO  testCase.Account_Creation - ********** Starting verify_Account_Created Test **********
+23:58:48.843 [TestNG-tests-2] INFO  testCase.Account_Creation - Browser Launched
+23:58:52.152 [TestNG-tests-2] INFO  testCase.Account_Creation - Clicked on SignUp/Login button
+23:58:52.205 [TestNG-tests-2] INFO  testCase.Account_Creation - SignUp/Login Page Opened
+23:58:52.214 [TestNG-tests-2] INFO  testCase.Account_Creation - Providing User details for SignUp
+23:58:54.083 [TestNG-tests-2] INFO  testCase.Account_Creation - Entered Name in SignUp Form
+23:58:55.418 [TestNG-tests-3] INFO  testCase.Account_Creation - Navigated to Automation Exercise Website
+23:58:55.424 [TestNG-tests-3] INFO  testCase.Account_Creation - ********** Starting verify_Account_Created Test **********
+23:58:55.425 [TestNG-tests-3] INFO  testCase.Account_Creation - Browser Launched
+23:58:55.874 [TestNG-tests-2] INFO  testCase.Account_Creation - Entered Email in SignUp Form
+23:58:56.051 [TestNG-tests-1] INFO  testCase.Account_Creation - Navigated to Automation Exercise Website
+23:58:56.060 [TestNG-tests-1] INFO  testCase.Account_Creation - ********** Starting verify_Account_Created Test **********
+23:58:56.063 [TestNG-tests-1] INFO  testCase.Account_Creation - Browser Launched
+23:58:57.004 [TestNG-tests-2] ERROR testCase.Account_Creation - Error occurred in verify_Account_Created Test: element click intercepted: Element <button type="submit" data-qa="signup-button" class="btn btn-default">...</button> is not clickable at point (817, 420). Other element would receive the click: <iframe id="aswift_2" name="aswift_2" style="min-height: auto !important; max-height: none !important; min-width: auto !important; max-width: none !important; width: 100vw !important; height: 100vh !important; inset: 0px auto auto 0px !important; position: absolute !important; clear: none !important; display: inline !important; float: none !important; margin: 0px !important; opacity: 1 !important; overflow: visible !important; padding: 0px !important; vertical-align: baseline !important; visibility: visible !important; z-index: auto !important;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="" height="" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" src="https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;adk=1812271808&amp;client=ca-pub-1677597403311019&amp;fa=8&amp;ifi=3&amp;uci=a!3" data-google-container-id="a!3" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CLravPzfo5gDFVmU2AUdJg4tIg" data-load-complete="true"></iframe>
+  (Session info: MicrosoftEdge=158.0.4370.33)
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [b7000759daa169905f48cdf882bdae2d, clickElement {id=f.81CF54F88F2F178F599000FCBF89E2B1.d.53BE7D7B0F071B5327D9000241780343.e.39}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.33, fedcm:accounts: true, goog:processID: 23520, ms:edgeOptions: {debuggerAddress: localhost:60497}, msedge: {msedgedriverVersion: 158.0.4370.33 (56b8f6918200..., userDataDir: C:\Users\NAREND~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60497/devtoo..., se:cdpVersion: 158.0.4370.33, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (b7000759daa169905f48cdf882bdae2d)] -> xpath: //button[@data-qa="signup-button"]]
+Session ID: b7000759daa169905f48cdf882bdae2d
+23:58:57.006 [TestNG-tests-2] DEBUG testCase.Account_Creation - Debug logs: 
+org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button type="submit" data-qa="signup-button" class="btn btn-default">...</button> is not clickable at point (817, 420). Other element would receive the click: <iframe id="aswift_2" name="aswift_2" style="min-height: auto !important; max-height: none !important; min-width: auto !important; max-width: none !important; width: 100vw !important; height: 100vh !important; inset: 0px auto auto 0px !important; position: absolute !important; clear: none !important; display: inline !important; float: none !important; margin: 0px !important; opacity: 1 !important; overflow: visible !important; padding: 0px !important; vertical-align: baseline !important; visibility: visible !important; z-index: auto !important;" sandbox="allow-forms allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts allow-top-navigation-by-user-activation" width="" height="" frameborder="0" marginwidth="0" marginheight="0" vspace="0" hspace="0" allowtransparency="true" scrolling="no" src="https://googleads.g.doubleclick.net/pagead/html/r20261118/r20190131/zrt_lookup_fy2021.html#RS-0-&amp;adk=1812271808&amp;client=ca-pub-1677597403311019&amp;fa=8&amp;ifi=3&amp;uci=a!3" data-google-container-id="a!3" tabindex="0" title="Advertisement" aria-label="Advertisement" data-google-query-id="CLravPzfo5gDFVmU2AUdJg4tIg" data-load-complete="true"></iframe>
+  (Session info: MicrosoftEdge=158.0.4370.33)
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.edge.EdgeDriver
+Command: [b7000759daa169905f48cdf882bdae2d, clickElement {id=f.81CF54F88F2F178F599000FCBF89E2B1.d.53BE7D7B0F071B5327D9000241780343.e.39}]
+Capabilities {acceptInsecureCerts: false, browserName: MicrosoftEdge, browserVersion: 158.0.4370.33, fedcm:accounts: true, goog:processID: 23520, ms:edgeOptions: {debuggerAddress: localhost:60497}, msedge: {msedgedriverVersion: 158.0.4370.33 (56b8f6918200..., userDataDir: C:\Users\NAREND~1\AppData\L...}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60497/devtoo..., se:cdpVersion: 158.0.4370.33, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[EdgeDriver: MicrosoftEdge on windows (b7000759daa169905f48cdf882bdae2d)] -> xpath: //button[@data-qa="signup-button"]]
+Session ID: b7000759daa169905f48cdf882bdae2d
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy30.click(Unknown Source)
+	at pageObject.SignInUpPage.clickSignup(SignInUpPage.java:67)
+	at testCase.Account_Creation.verify_Account_Created(Account_Creation.java:34)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+23:58:57.011 [TestNG-tests-3] INFO  testCase.Account_Creation - Clicked on SignUp/Login button
+23:58:57.012 [TestNG-tests-3] INFO  testCase.Account_Creation - SignUp/Login Page Opened
+23:58:57.012 [TestNG-tests-3] INFO  testCase.Account_Creation - Providing User details for SignUp
+23:58:57.095 [TestNG-tests-3] INFO  testCase.Account_Creation - Entered Name in SignUp Form
+23:58:57.178 [TestNG-tests-3] INFO  testCase.Account_Creation - Entered Email in SignUp Form
+23:58:58.729 [TestNG-tests-3] INFO  testCase.Account_Creation - Clicked on SignUp button
+23:58:58.753 [TestNG-tests-3] INFO  testCase.Account_Creation - SignUp Form Opened
+23:58:58.836 [TestNG-tests-3] INFO  testCase.Account_Creation - Clicked on Mrs Radio Button
+23:58:58.872 [TestNG-tests-3] INFO  testCase.Account_Creation - Entered Password in SignUp Form
+23:58:59.152 [TestNG-tests-3] INFO  testCase.Account_Creation - Selected Day in SignUp Form
+23:58:59.229 [TestNG-tests-3] INFO  testCase.Account_Creation - Selected Month in SignUp Form
+23:58:59.689 [TestNG-tests-3] INFO  testCase.Account_Creation - Selected Year in SignUp Form
+23:59:00.216 [TestNG-tests-1] INFO  testCase.Account_Creation - Clicked on SignUp/Login button
+23:59:00.218 [TestNG-tests-1] INFO  testCase.Account_Creation - SignUp/Login Page Opened
+23:59:00.218 [TestNG-tests-1] INFO  testCase.Account_Creation - Providing User details for SignUp
+23:59:00.379 [TestNG-tests-1] INFO  testCase.Account_Creation - Entered Name in SignUp Form
+23:59:00.619 [TestNG-tests-1] INFO  testCase.Account_Creation - Entered Email in SignUp Form
+23:59:02.692 [TestNG-tests-1] INFO  testCase.Account_Creation - Clicked on SignUp button
+23:59:02.695 [TestNG-tests-1] INFO  testCase.Account_Creation - SignUp Form Opened
+23:59:02.810 [TestNG-tests-2] INFO  testCase.Account_Creation - Browser Closed
+23:59:03.068 [TestNG-tests-1] INFO  testCase.Account_Creation - Clicked on Mrs Radio Button
+23:59:03.355 [TestNG-tests-1] INFO  testCase.Account_Creation - Entered Password in SignUp Form
+23:59:03.956 [TestNG-tests-1] INFO  testCase.Account_Creation - Selected Day in SignUp Form
+23:59:04.134 [TestNG-tests-1] INFO  testCase.Account_Creation - Selected Month in SignUp Form
+23:59:04.676 [TestNG-tests-1] INFO  testCase.Account_Creation - Selected Year in SignUp Form
+23:59:04.783 [TestNG-tests-3] INFO  testCase.Account_Creation - Clicked on Newsletter Checkbox
+23:59:04.884 [TestNG-tests-3] INFO  testCase.Account_Creation - Clicked on Offers Checkbox
+23:59:04.942 [TestNG-tests-3] INFO  testCase.Account_Creation - Entered First Name in SignUp Form
+23:59:05.018 [TestNG-tests-3] INFO  testCase.Account_Creation - Entered Last Name in SignUp Form
+23:59:05.067 [TestNG-tests-3] INFO  testCase.Account_Creation - Entered Company in SignUp Form
+23:59:05.106 [TestNG-tests-3] INFO  testCase.Account_Creation - Entered Address1 in SignUp Form
+23:59:05.139 [TestNG-tests-3] INFO  testCase.Account_Creation - Entered Address2 in SignUp Form
+23:59:09.836 [TestNG-tests-1] INFO  testCase.Account_Creation - Clicked on Newsletter Checkbox
+23:59:10.051 [TestNG-tests-1] INFO  testCase.Account_Creation - Clicked on Offers Checkbox
+23:59:10.359 [TestNG-tests-1] INFO  testCase.Account_Creation - Entered First Name in SignUp Form
+23:59:10.445 [TestNG-tests-3] INFO  testCase.Account_Creation - Selected Country in SignUp Form
+23:59:10.489 [TestNG-tests-3] INFO  testCase.Account_Creation - Entered State in SignUp Form
+23:59:10.536 [TestNG-tests-3] INFO  testCase.Account_Creation - Entered City in SignUp Form
+23:59:10.597 [TestNG-tests-3] INFO  testCase.Account_Creation - Entered Zipcode in SignUp Form
+23:59:10.667 [TestNG-tests-1] INFO  testCase.Account_Creation - Entered Last Name in SignUp Form
+23:59:10.688 [TestNG-tests-3] INFO  testCase.Account_Creation - Entered Mobile Number in SignUp Form
+23:59:10.828 [TestNG-tests-1] INFO  testCase.Account_Creation - Entered Company in SignUp Form
+23:59:10.962 [TestNG-tests-1] INFO  testCase.Account_Creation - Entered Address1 in SignUp Form
+23:59:11.113 [TestNG-tests-1] INFO  testCase.Account_Creation - Entered Address2 in SignUp Form
+23:59:14.490 [TestNG-tests-3] INFO  testCase.Account_Creation - Clicked on Create Account button
+23:59:14.529 [TestNG-tests-3] INFO  testCase.Account_Creation - Account Created Text: ACCOUNT CREATED!
+23:59:14.529 [TestNG-tests-3] INFO  testCase.Account_Creation - ********** Finished_Account_Creation **********
+23:59:14.551 [TestNG-tests-3] INFO  testCase.Account_Creation - Account Created Text Verified
+23:59:16.618 [TestNG-tests-1] INFO  testCase.Account_Creation - Selected Country in SignUp Form
+23:59:16.810 [TestNG-tests-1] INFO  testCase.Account_Creation - Entered State in SignUp Form
+23:59:16.975 [TestNG-tests-1] INFO  testCase.Account_Creation - Entered City in SignUp Form
+23:59:17.104 [TestNG-tests-1] INFO  testCase.Account_Creation - Entered Zipcode in SignUp Form
+23:59:17.246 [TestNG-tests-3] INFO  testCase.Account_Creation - Clicked on Continue button
+23:59:17.246 [TestNG-tests-3] INFO  testCase.Account_Creation - ********** Finished verify_Account_Created Test **********
+23:59:17.292 [TestNG-tests-1] INFO  testCase.Account_Creation - Entered Mobile Number in SignUp Form
+23:59:19.094 [TestNG-tests-3] INFO  testCase.Account_Creation - Browser Closed
+23:59:20.217 [TestNG-tests-1] INFO  testCase.Account_Creation - Clicked on Create Account button
+23:59:20.280 [TestNG-tests-1] INFO  testCase.Account_Creation - Account Created Text: ACCOUNT CREATED!
+23:59:20.281 [TestNG-tests-1] INFO  testCase.Account_Creation - ********** Finished_Account_Creation **********
+23:59:20.385 [TestNG-tests-1] INFO  testCase.Account_Creation - Account Created Text Verified
+23:59:20.530 [TestNG-tests-1] INFO  testCase.Account_Creation - Clicked on Continue button
+23:59:20.530 [TestNG-tests-1] INFO  testCase.Account_Creation - ********** Finished verify_Account_Created Test **********
+23:59:20.687 [TestNG-tests-1] INFO  testCase.Account_Creation - Browser Closed

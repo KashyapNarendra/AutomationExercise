@@ -1,0 +1,247 @@
+00:21:34.322 [main] INFO  testCase.Account_Creation - Navigated to Automation Exercise Website
+00:21:34.396 [main] INFO  testCase.Account_Creation - ********** Starting verify_Account_Created Test **********
+00:21:34.443 [main] INFO  testCase.Account_Creation - Browser Launched
+00:21:36.209 [main] INFO  testCase.Account_Creation - Clicked on SignUp/Login button
+00:21:36.212 [main] INFO  testCase.Account_Creation - SignUp/Login Page Opened
+00:21:36.213 [main] INFO  testCase.Account_Creation - Providing User details for SignUp
+00:21:36.456 [main] INFO  testCase.Account_Creation - Entered Name in SignUp Form
+00:21:36.550 [main] INFO  testCase.Account_Creation - Entered Email in SignUp Form
+00:21:38.087 [main] INFO  testCase.Account_Creation - Clicked on SignUp button
+00:21:38.093 [main] INFO  testCase.Account_Creation - SignUp Form Opened
+00:21:38.245 [main] INFO  testCase.Account_Creation - Clicked on Mrs Radio Button
+00:21:38.347 [main] INFO  testCase.Account_Creation - Entered Password in SignUp Form
+00:21:38.718 [main] INFO  testCase.Account_Creation - Selected Day in SignUp Form
+00:21:38.846 [main] INFO  testCase.Account_Creation - Selected Month in SignUp Form
+00:21:39.224 [main] INFO  testCase.Account_Creation - Selected Year in SignUp Form
+00:21:44.304 [main] INFO  testCase.Account_Creation - Clicked on Newsletter Checkbox
+00:21:44.345 [main] INFO  testCase.Account_Creation - Clicked on Offers Checkbox
+00:21:44.415 [main] INFO  testCase.Account_Creation - Entered First Name in SignUp Form
+00:21:44.602 [main] INFO  testCase.Account_Creation - Entered Last Name in SignUp Form
+00:21:44.705 [main] INFO  testCase.Account_Creation - Entered Company in SignUp Form
+00:21:44.779 [main] INFO  testCase.Account_Creation - Entered Address1 in SignUp Form
+00:21:44.852 [main] INFO  testCase.Account_Creation - Entered Address2 in SignUp Form
+00:21:50.229 [main] INFO  testCase.Account_Creation - Selected Country in SignUp Form
+00:21:50.345 [main] INFO  testCase.Account_Creation - Entered State in SignUp Form
+00:21:50.426 [main] INFO  testCase.Account_Creation - Entered City in SignUp Form
+00:21:50.522 [main] INFO  testCase.Account_Creation - Entered Zipcode in SignUp Form
+00:21:50.597 [main] INFO  testCase.Account_Creation - Entered Mobile Number in SignUp Form
+00:21:54.639 [main] INFO  testCase.Account_Creation - Clicked on Create Account button
+00:21:54.691 [main] INFO  testCase.Account_Creation - Account Created Text: ACCOUNT CREATED!
+00:21:54.691 [main] INFO  testCase.Account_Creation - ********** Finished_Account_Creation **********
+00:21:54.814 [main] INFO  testCase.Account_Creation - Account Created Text Verified
+00:21:58.365 [main] INFO  testCase.Account_Creation - Clicked on Continue button
+00:21:58.365 [main] INFO  testCase.Account_Creation - ********** Finished verify_Account_Created Test **********
+00:21:58.796 [main] INFO  testCase.Account_Creation - Browser Closed
+13:12:13.658 [main] INFO  testCase.Account_Creation - Navigated to Automation Exercise Website
+13:12:13.734 [main] INFO  testCase.Account_Creation - ********** Starting verify_Account_Created Test **********
+13:12:13.839 [main] INFO  testCase.Account_Creation - Browser Launched
+13:12:16.277 [main] INFO  testCase.Account_Creation - Clicked on SignUp/Login button
+13:12:16.311 [main] INFO  testCase.Account_Creation - SignUp/Login Page Opened
+13:12:16.311 [main] INFO  testCase.Account_Creation - Providing User details for SignUp
+13:12:16.533 [main] INFO  testCase.Account_Creation - Entered Name in SignUp Form
+13:12:16.632 [main] INFO  testCase.Account_Creation - Entered Email in SignUp Form
+13:12:27.358 [main] INFO  testCase.Account_Creation - Clicked on SignUp button
+13:12:27.379 [main] INFO  testCase.Account_Creation - SignUp Form Opened
+13:12:27.569 [main] INFO  testCase.Account_Creation - Clicked on Mrs Radio Button
+13:12:27.644 [main] INFO  testCase.Account_Creation - Entered Password in SignUp Form
+13:12:28.046 [main] INFO  testCase.Account_Creation - Selected Day in SignUp Form
+13:12:28.177 [main] INFO  testCase.Account_Creation - Selected Month in SignUp Form
+13:12:28.531 [main] INFO  testCase.Account_Creation - Selected Year in SignUp Form
+13:12:33.663 [main] INFO  testCase.Account_Creation - Clicked on Newsletter Checkbox
+13:12:33.762 [main] INFO  testCase.Account_Creation - Clicked on Offers Checkbox
+13:12:33.844 [main] INFO  testCase.Account_Creation - Entered First Name in SignUp Form
+13:12:33.941 [main] INFO  testCase.Account_Creation - Entered Last Name in SignUp Form
+13:12:34.032 [main] INFO  testCase.Account_Creation - Entered Company in SignUp Form
+13:12:34.114 [main] INFO  testCase.Account_Creation - Entered Address1 in SignUp Form
+13:12:34.205 [main] INFO  testCase.Account_Creation - Entered Address2 in SignUp Form
+13:12:39.508 [main] INFO  testCase.Account_Creation - Selected Country in SignUp Form
+13:12:39.561 [main] INFO  testCase.Account_Creation - Entered State in SignUp Form
+13:12:39.620 [main] INFO  testCase.Account_Creation - Entered City in SignUp Form
+13:12:39.747 [main] INFO  testCase.Account_Creation - Entered Zipcode in SignUp Form
+13:12:39.823 [main] INFO  testCase.Account_Creation - Entered Mobile Number in SignUp Form
+13:13:05.035 [main] INFO  testCase.Account_Creation - Clicked on Create Account button
+13:13:05.107 [main] INFO  testCase.Account_Creation - Account Created Text: ACCOUNT CREATED!
+13:13:05.107 [main] INFO  testCase.Account_Creation - ********** Finished_Account_Creation **********
+13:13:05.272 [main] INFO  testCase.Account_Creation - Account Created Text Verified
+13:13:05.438 [main] INFO  testCase.Account_Creation - Clicked on Continue button
+13:13:05.438 [main] INFO  testCase.Account_Creation - ********** Finished verify_Account_Created Test **********
+13:13:05.722 [main] INFO  testCase.Account_Creation - Browser Closed
+20:12:53.300 [main] INFO  testCase.TestUserPage - Navigated to Automation Exercise Website
+20:12:55.010 [main] INFO  testCase.TestUserPage - Clicked on SignUp/Login button
+20:12:55.247 [main] INFO  testCase.TestUserPage - Entered Email in SignIn Form
+20:12:55.438 [main] INFO  testCase.TestUserPage - Entered Password in SignIn Form
+20:12:55.534 [main] INFO  testCase.TestUserPage - Clicked on Login button
+20:12:59.314 [main] INFO  testCase.TestUserPage - Browser Closed
+20:24:34.792 [main] INFO  testCase.TestUserPage - Navigated to Automation Exercise Website
+20:24:54.351 [main] INFO  testCase.TestUserPage - Navigated to Automation Exercise Website
+20:24:57.423 [main] INFO  testCase.TestUserPage - Clicked on SignUp/Login button
+20:24:57.643 [main] INFO  testCase.TestUserPage - Entered Email in SignIn Form
+20:24:57.745 [main] INFO  testCase.TestUserPage - Entered Password in SignIn Form
+20:25:11.888 [main] INFO  testCase.TestUserPage - Clicked on Login button
+20:25:12.318 [main] INFO  testCase.TestUserPage - Browser Closed
+20:26:52.339 [main] INFO  testCase.TestUserPage - Navigated to Automation Exercise Website
+20:26:55.711 [main] INFO  testCase.TestUserPage - Clicked on SignUp/Login button
+20:26:55.941 [main] INFO  testCase.TestUserPage - Entered Email in SignIn Form
+20:26:56.043 [main] INFO  testCase.TestUserPage - Entered Password in SignIn Form
+20:26:58.992 [main] INFO  testCase.TestUserPage - Clicked on Login button
+20:26:59.241 [main] INFO  testCase.TestUserPage - Browser Closed
+20:27:28.678 [main] INFO  testCase.TestUserPage - Navigated to Automation Exercise Website
+20:27:32.314 [main] INFO  testCase.TestUserPage - Clicked on SignUp/Login button
+20:27:32.520 [main] INFO  testCase.TestUserPage - Entered Email in SignIn Form
+20:27:32.618 [main] INFO  testCase.TestUserPage - Entered Password in SignIn Form
+20:27:47.206 [main] INFO  testCase.TestUserPage - Clicked on Login button
+20:27:47.605 [main] INFO  testCase.TestUserPage - Browser Closed
+20:28:37.841 [main] INFO  testCase.TestUserPage - Navigated to Automation Exercise Website
+20:28:41.424 [main] INFO  testCase.TestUserPage - Clicked on SignUp/Login button
+20:28:41.648 [main] INFO  testCase.TestUserPage - Entered Email in SignIn Form
+20:28:41.764 [main] INFO  testCase.TestUserPage - Entered Password in SignIn Form
+20:28:56.853 [main] INFO  testCase.TestUserPage - Clicked on Login button
+20:28:57.258 [main] INFO  testCase.TestUserPage - Browser Closed
+20:31:28.766 [main] INFO  testCase.TestUserPage - Navigated to Automation Exercise Website
+20:31:32.381 [main] INFO  testCase.TestUserPage - Clicked on SignUp/Login button
+20:31:32.612 [main] INFO  testCase.TestUserPage - Entered Email in SignIn Form
+20:31:32.715 [main] INFO  testCase.TestUserPage - Entered Password in SignIn Form
+20:31:39.476 [main] INFO  testCase.TestUserPage - Clicked on Login button
+20:31:39.857 [main] INFO  testCase.TestUserPage - Browser Closed
+20:35:20.334 [main] INFO  testCase.TestUserPage - Navigated to Automation Exercise Website
+20:35:23.988 [main] INFO  testCase.TestUserPage - Clicked on SignUp/Login button
+20:35:24.229 [main] INFO  testCase.TestUserPage - Entered Email in SignIn Form
+20:35:24.319 [main] INFO  testCase.TestUserPage - Entered Password in SignIn Form
+20:35:47.904 [main] INFO  testCase.TestUserPage - Clicked on Login button
+20:35:48.820 [main] INFO  testCase.TestUserPage - Browser Closed
+20:37:54.250 [main] INFO  testCase.TestUserPage - Navigated to Automation Exercise Website
+20:37:57.050 [main] INFO  testCase.TestUserPage - Clicked on SignUp/Login button
+20:37:57.248 [main] INFO  testCase.TestUserPage - Entered Email in SignIn Form
+20:37:57.331 [main] INFO  testCase.TestUserPage - Entered Password in SignIn Form
+20:37:59.534 [main] INFO  testCase.TestUserPage - Clicked on Login button
+20:37:59.859 [main] INFO  testCase.TestUserPage - Browser Closed
+20:38:39.167 [main] INFO  testCase.TestUserPage - Navigated to Automation Exercise Website
+20:38:42.367 [main] INFO  testCase.TestUserPage - Clicked on SignUp/Login button
+20:38:42.577 [main] INFO  testCase.TestUserPage - Entered Email in SignIn Form
+20:38:42.688 [main] INFO  testCase.TestUserPage - Entered Password in SignIn Form
+20:38:45.968 [main] INFO  testCase.TestUserPage - Clicked on Login button
+20:38:46.300 [main] INFO  testCase.TestUserPage - Browser Closed
+20:42:06.643 [main] INFO  testCase.TestUserPage - Navigated to Automation Exercise Website
+20:42:09.033 [main] INFO  testCase.TestUserPage - Clicked on SignUp/Login button
+20:42:09.384 [main] INFO  testCase.TestUserPage - Entered Email in SignIn Form
+20:42:09.584 [main] INFO  testCase.TestUserPage - Entered Password in SignIn Form
+20:42:12.061 [main] INFO  testCase.TestUserPage - Clicked on Login button
+20:42:12.462 [main] INFO  testCase.TestUserPage - Browser Closed
+20:43:41.705 [main] INFO  testCase.TestUserPage - Navigated to Automation Exercise Website
+20:43:44.442 [main] INFO  testCase.TestUserPage - Clicked on SignUp/Login button
+20:43:44.552 [main] INFO  testCase.TestUserPage - Entered Email in SignIn Form
+20:43:44.754 [main] INFO  testCase.TestUserPage - Entered Password in SignIn Form
+20:43:47.110 [main] INFO  testCase.TestUserPage - Clicked on Login button
+20:43:47.283 [main] INFO  testCase.TestUserPage - Browser Closed
+20:44:55.841 [main] INFO  testCase.TestUserPage - Navigated to Automation Exercise Website
+20:44:58.974 [main] INFO  testCase.TestUserPage - Clicked on SignUp/Login button
+20:44:59.207 [main] INFO  testCase.TestUserPage - Entered Email in SignIn Form
+20:44:59.297 [main] INFO  testCase.TestUserPage - Entered Password in SignIn Form
+20:45:06.354 [main] INFO  testCase.TestUserPage - Clicked on Login button
+20:45:06.689 [main] INFO  testCase.TestUserPage - Browser Closed
+20:46:03.607 [main] INFO  testCase.TestUserPage - Navigated to Automation Exercise Website
+20:46:06.728 [main] INFO  testCase.TestUserPage - Clicked on SignUp/Login button
+20:46:06.942 [main] INFO  testCase.TestUserPage - Entered Email in SignIn Form
+20:46:07.026 [main] INFO  testCase.TestUserPage - Entered Password in SignIn Form
+20:46:32.879 [main] INFO  testCase.TestUserPage - Clicked on Login button
+20:46:36.405 [main] INFO  testCase.TestUserPage - Browser Closed
+20:51:19.419 [main] INFO  testCase.TestUserPage - Navigated to Automation Exercise Website
+20:51:25.132 [main] INFO  testCase.TestUserPage - Clicked on SignUp/Login button
+20:51:25.382 [main] INFO  testCase.TestUserPage - Entered Email in SignIn Form
+20:51:25.482 [main] INFO  testCase.TestUserPage - Entered Password in SignIn Form
+20:51:25.588 [main] INFO  testCase.TestUserPage - Clicked on Login button
+20:51:44.122 [main] INFO  testCase.TestUserPage - Verified Logo is displayed
+20:51:45.296 [main] INFO  testCase.TestUserPage - Clicked on Logout button
+20:51:45.496 [main] INFO  testCase.TestUserPage - Browser Closed
+23:41:27.875 [main] INFO  testCase.TC03_LogInDDT - Navigated to Automation Exercise Website
+23:41:28.134 [main] INFO  testCase.TC03_LogInDDT - Browser Closed
+23:43:36.559 [main] INFO  testCase.TC03_LogInDDT - Navigated to Automation Exercise Website
+23:43:36.825 [main] INFO  testCase.TC03_LogInDDT - Browser Closed
+23:44:44.716 [main] INFO  testCase.TC03_LogInDDT - Navigated to Automation Exercise Website
+23:44:45.165 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:45.175 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:45.178 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:46.189 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:46.201 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:46.202 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:46.250 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:46.258 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:46.259 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:46.375 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:46.375 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:46.375 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:46.424 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:46.424 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:46.431 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:46.472 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:46.480 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:46.480 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:46.530 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:46.530 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:46.530 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:46.571 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:46.571 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:46.579 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:46.620 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:46.620 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:46.620 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:46.664 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:46.669 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:46.669 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:46.717 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:46.719 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:46.721 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:46.762 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:46.762 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:46.762 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:46.792 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:46.792 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:46.792 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:46.825 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:46.825 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:46.825 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:46.850 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:46.850 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:46.850 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:46.890 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:46.890 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:46.898 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:46.930 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:46.932 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:46.932 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:46.967 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:46.968 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:46.970 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:47.002 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:47.003 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:47.003 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:47.031 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:47.031 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:47.031 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:47.064 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:47.064 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:47.064 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:47.090 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:47.090 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:47.096 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:47.121 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+23:44:47.121 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+23:44:47.121 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+23:44:49.881 [main] INFO  testCase.TC03_LogInDDT - Clicked on SignUp/Login button
+23:44:50.138 [main] INFO  testCase.TC03_LogInDDT - Entered Email in SignIn Form
+23:44:50.228 [main] INFO  testCase.TC03_LogInDDT - Entered Password in SignIn Form
+23:45:14.253 [main] INFO  testCase.TC03_LogInDDT - Clicked on Login button
+23:45:14.395 [main] INFO  testCase.TC03_LogInDDT - Verified Logo is displayed
+23:45:17.221 [main] INFO  testCase.TC03_LogInDDT - Clicked on Logout button
+23:45:17.259 [main] INFO  testCase.TC03_LogInDDT - ********** Ending verify_LoginDDT Test **********
+23:45:17.475 [main] INFO  testCase.TC03_LogInDDT - Clicked on SignUp/Login button
+23:45:17.559 [main] INFO  testCase.TC03_LogInDDT - Entered Email in SignIn Form
+23:45:17.681 [main] INFO  testCase.TC03_LogInDDT - Entered Password in SignIn Form
+23:45:25.948 [main] INFO  testCase.TC03_LogInDDT - Clicked on SignUp/Login button
+23:45:26.140 [main] INFO  testCase.TC03_LogInDDT - Entered Email in SignIn Form
+23:45:26.236 [main] INFO  testCase.TC03_LogInDDT - Entered Password in SignIn Form
+23:45:29.575 [main] INFO  testCase.TC03_LogInDDT - Clicked on Login button
+23:45:29.764 [main] INFO  testCase.TC03_LogInDDT - Verified Logo is displayed
+23:45:31.556 [main] INFO  testCase.TC03_LogInDDT - Clicked on Logout button
+23:45:31.605 [main] INFO  testCase.TC03_LogInDDT - ********** Ending verify_LoginDDT Test **********
+23:45:31.958 [main] INFO  testCase.TC03_LogInDDT - Browser Closed

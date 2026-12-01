@@ -1,0 +1,285 @@
+23:05:26.188 [main] INFO  testCase.Account_Creation - Navigated to Automation Exercise Website
+23:05:26.309 [main] INFO  testCase.Account_Creation - ********** Starting verify_Account_Created Test **********
+23:05:26.397 [main] INFO  testCase.Account_Creation - Browser Launched
+23:05:28.442 [main] INFO  testCase.Account_Creation - Clicked on SignUp/Login button
+23:05:28.449 [main] INFO  testCase.Account_Creation - SignUp/Login Page Opened
+23:05:28.450 [main] INFO  testCase.Account_Creation - Providing User details for SignUp
+23:05:28.819 [main] INFO  testCase.Account_Creation - Entered Name in SignUp Form
+23:05:28.994 [main] INFO  testCase.Account_Creation - Entered Email in SignUp Form
+23:05:30.806 [main] INFO  testCase.Account_Creation - Clicked on SignUp button
+23:05:30.818 [main] INFO  testCase.Account_Creation - SignUp Form Opened
+23:05:31.078 [main] INFO  testCase.Account_Creation - Clicked on Mrs Radio Button
+23:05:31.199 [main] INFO  testCase.Account_Creation - Entered Password in SignUp Form
+23:05:31.865 [main] INFO  testCase.Account_Creation - Selected Day in SignUp Form
+23:05:32.077 [main] INFO  testCase.Account_Creation - Selected Month in SignUp Form
+23:05:32.627 [main] INFO  testCase.Account_Creation - Selected Year in SignUp Form
+23:05:37.762 [main] INFO  testCase.Account_Creation - Clicked on Newsletter Checkbox
+23:05:37.866 [main] INFO  testCase.Account_Creation - Clicked on Offers Checkbox
+23:05:38.001 [main] INFO  testCase.Account_Creation - Entered First Name in SignUp Form
+23:05:38.134 [main] INFO  testCase.Account_Creation - Entered Last Name in SignUp Form
+23:05:38.260 [main] INFO  testCase.Account_Creation - Entered Company in SignUp Form
+23:05:38.382 [main] INFO  testCase.Account_Creation - Entered Address1 in SignUp Form
+23:05:38.470 [main] INFO  testCase.Account_Creation - Entered Address2 in SignUp Form
+23:05:43.856 [main] INFO  testCase.Account_Creation - Selected Country in SignUp Form
+23:05:53.904 [main] ERROR testCase.Account_Creation - Error occurred in verify_Account_Created Test: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id="sstate"]"}
+  (Session info: chrome=158.0.8127.37)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3a24b13016d92c74d54f0a604289df46, findElement {using=xpath, value=//input[@id="sstate"]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\NAREND~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60657}, goog:processID: 15752, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60657/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3a24b13016d92c74d54f0a604289df46
+23:05:53.905 [main] DEBUG testCase.Account_Creation - Debug logs: 
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@id="sstate"]"}
+  (Session info: chrome=158.0.8127.37)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [3a24b13016d92c74d54f0a604289df46, findElement {using=xpath, value=//input[@id="sstate"]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\NAREND~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60657}, goog:processID: 15752, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60657/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3a24b13016d92c74d54f0a604289df46
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:173)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:406)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:400)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:69)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy29.sendKeys(Unknown Source)
+	at pageObject.SignUpForm.enterState(SignUpForm.java:134)
+	at testCase.Account_Creation.verify_Account_Created(Account_Creation.java:81)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+23:05:54.296 [main] INFO  testCase.Account_Creation - Browser Closed
+23:06:45.002 [main] INFO  testCase.Account_Creation - Navigated to Automation Exercise Website
+23:06:45.051 [main] INFO  testCase.Account_Creation - ********** Starting verify_Account_Created Test **********
+23:06:45.099 [main] INFO  testCase.Account_Creation - Browser Launched
+23:06:46.813 [main] INFO  testCase.Account_Creation - Clicked on SignUp/Login button
+23:06:46.817 [main] INFO  testCase.Account_Creation - SignUp/Login Page Opened
+23:06:46.818 [main] INFO  testCase.Account_Creation - Providing User details for SignUp
+23:06:47.049 [main] INFO  testCase.Account_Creation - Entered Name in SignUp Form
+23:06:47.159 [main] INFO  testCase.Account_Creation - Entered Email in SignUp Form
+23:06:48.563 [main] INFO  testCase.Account_Creation - Clicked on SignUp button
+23:06:48.572 [main] INFO  testCase.Account_Creation - SignUp Form Opened
+23:06:48.787 [main] INFO  testCase.Account_Creation - Clicked on Mrs Radio Button
+23:06:48.901 [main] INFO  testCase.Account_Creation - Entered Password in SignUp Form
+23:06:49.335 [main] INFO  testCase.Account_Creation - Selected Day in SignUp Form
+23:06:49.495 [main] INFO  testCase.Account_Creation - Selected Month in SignUp Form
+23:06:49.959 [main] INFO  testCase.Account_Creation - Selected Year in SignUp Form
+23:06:55.058 [main] INFO  testCase.Account_Creation - Clicked on Newsletter Checkbox
+23:06:55.156 [main] INFO  testCase.Account_Creation - Clicked on Offers Checkbox
+23:06:55.264 [main] INFO  testCase.Account_Creation - Entered First Name in SignUp Form
+23:06:55.353 [main] INFO  testCase.Account_Creation - Entered Last Name in SignUp Form
+23:06:55.440 [main] INFO  testCase.Account_Creation - Entered Company in SignUp Form
+23:06:55.537 [main] INFO  testCase.Account_Creation - Entered Address1 in SignUp Form
+23:06:55.633 [main] INFO  testCase.Account_Creation - Entered Address2 in SignUp Form
+23:07:01.034 [main] INFO  testCase.Account_Creation - Selected Country in SignUp Form
+23:07:01.152 [main] INFO  testCase.Account_Creation - Entered State in SignUp Form
+23:07:01.286 [main] INFO  testCase.Account_Creation - Entered City in SignUp Form
+23:07:01.365 [main] INFO  testCase.Account_Creation - Entered Zipcode in SignUp Form
+23:07:01.477 [main] INFO  testCase.Account_Creation - Entered Mobile Number in SignUp Form
+23:07:04.917 [main] INFO  testCase.Account_Creation - Clicked on Create Account button
+23:07:04.967 [main] INFO  testCase.Account_Creation - Account Created Text: ACCOUNT CREATED!
+23:07:04.969 [main] INFO  testCase.Account_Creation - ********** Finished_Account_Creation **********
+23:07:05.076 [main] INFO  testCase.Account_Creation - Account Created Text Verified
+23:07:07.838 [main] INFO  testCase.Account_Creation - Clicked on Continue button
+23:07:07.838 [main] INFO  testCase.Account_Creation - ********** Finished verify_Account_Created Test **********
+23:07:08.141 [main] INFO  testCase.Account_Creation - Browser Closed
+23:12:28.500 [main] INFO  testCase.Account_Creation - Navigated to Automation Exercise Website
+23:12:28.543 [main] INFO  testCase.Account_Creation - ********** Starting verify_Account_Created Test **********
+23:12:28.585 [main] INFO  testCase.Account_Creation - Browser Launched
+23:12:31.859 [main] INFO  testCase.Account_Creation - Clicked on SignUp/Login button
+23:12:31.860 [main] INFO  testCase.Account_Creation - SignUp/Login Page Opened
+23:12:31.861 [main] INFO  testCase.Account_Creation - Providing User details for SignUp
+23:12:32.043 [main] INFO  testCase.Account_Creation - Entered Name in SignUp Form
+23:12:32.156 [main] INFO  testCase.Account_Creation - Entered Email in SignUp Form
+23:12:34.266 [main] INFO  testCase.Account_Creation - Clicked on SignUp button
+23:12:34.273 [main] INFO  testCase.Account_Creation - SignUp Form Opened
+23:12:34.465 [main] INFO  testCase.Account_Creation - Clicked on Mrs Radio Button
+23:12:34.571 [main] INFO  testCase.Account_Creation - Entered Password in SignUp Form
+23:12:35.018 [main] INFO  testCase.Account_Creation - Selected Day in SignUp Form
+23:12:35.149 [main] INFO  testCase.Account_Creation - Selected Month in SignUp Form
+23:12:35.538 [main] INFO  testCase.Account_Creation - Selected Year in SignUp Form
+23:12:40.631 [main] INFO  testCase.Account_Creation - Clicked on Newsletter Checkbox
+23:12:40.745 [main] INFO  testCase.Account_Creation - Clicked on Offers Checkbox
+23:12:40.869 [main] INFO  testCase.Account_Creation - Entered First Name in SignUp Form
+23:12:40.969 [main] INFO  testCase.Account_Creation - Entered Last Name in SignUp Form
+23:12:41.094 [main] INFO  testCase.Account_Creation - Entered Company in SignUp Form
+23:12:41.238 [main] INFO  testCase.Account_Creation - Entered Address1 in SignUp Form
+23:12:41.321 [main] INFO  testCase.Account_Creation - Entered Address2 in SignUp Form
+23:12:46.794 [main] INFO  testCase.Account_Creation - Selected Country in SignUp Form
+23:12:46.908 [main] INFO  testCase.Account_Creation - Entered State in SignUp Form
+23:12:47.047 [main] INFO  testCase.Account_Creation - Entered City in SignUp Form
+23:12:47.191 [main] INFO  testCase.Account_Creation - Entered Zipcode in SignUp Form
+23:12:47.325 [main] INFO  testCase.Account_Creation - Entered Mobile Number in SignUp Form
+23:12:48.440 [main] ERROR testCase.Account_Creation - Error occurred in verify_Account_Created Test: element click intercepted: Element <button type="submit" data-qa="create-account" class="btn btn-default">...</button> is not clickable at point (360, 354). Other element would receive the click: <span title="..." style="color-scheme: initial !important; forced-color-adjust: initial !important; math-depth: initial !important; position: initial !important; position-anchor: initial !important; text-size-adjust: initial !important; appearance: initial !important; font-feature-settings: initial !important; font-kerning: initial !important; font-language-override: initial !important; font-optical-sizing: initial !important; font-palette: initial !important; font-size-adjust: initial !important; font-stretch: initial !important; font-style: initial !important; font-synthesis: initial !important; font-variant: initial !important; font-variation-settings: initial !important; position-area: initial !important; text-rendering: initial !important; text-spacing-trim: initial !important; -webkit-font-smoothing: initial !important; -webkit-locale: initial !important; -webkit-text-orientation: initial !important; -webkit-writing-mode: initial !important; zoom: initial !important; accent-color: initial !important; place-content: initial !important; place-items: initial !important; place-self: initial !important; alignment-baseline: initial !important; anchor-name: initial !important; anchor-scope: initial !important; animation-composition: initial !important; animation: initial !important; animation-trigger: initial !important; app-region: initial !important; aspect-ratio: initial !important; backdrop-filter: initial !important; backface-visibility: initial !important; background: initial !important; background-blend-mode: initial !important; baseline-shift: initial !important; baseline-source: initial !important; block-size: initial !important; border-block: initial !important; border: initial !important; border-radius: initial !important; border-collapse: initial !important; border-end-end-radius: initial !important; border-end-start-radius: initial !important; border-inline: initial !important; border-shape: initial !important; border-start-end-radius: initial !important; border-start-start-radius: initial !important; inset: initial !important; box-decoration-break: initial !important; box-shadow: initial !important; box-sizing: initial !important; break-after: initial !important; break-before: initial !important; break-inside: initial !important; buffered-rendering: initial !important; caption-side: initial !important; caret-animation: initial !important; caret-color: initial !important; caret-shape: initial !important; clear: initial !important; clip: initial !important; clip-path: initial !important; clip-rule: initial !important; color-interpolation: initial !important; color-interpolation-filters: initial !important; color-rendering: initial !important; columns: initial !important; column-fill: initial !important; gap: initial !important; rule-break: initial !important; rule: initial !important; rule-inset: initial !important; rule-visibility-items: initial !important; column-span: initial !important; contain: initial !important; contain-intrinsic-block-size: initial !important; contain-intrinsic-size: initial !important; contain-intrinsic-inline-size: initial !important; container: initial !important; content: initial !important; content-visibility: initial !important; corner-shape: initial !important; corner-block-end-shape: initial !important; corner-block-start-shape: initial !important; counter-increment: initial !important; counter-reset: initial !important; counter-set: initial !important; cx: initial !important; cy: initial !important; d: initial !important; display: initial !important; dominant-baseline: initial !important; dynamic-range-limit: initial !important; empty-cells: initial !important; field-sizing: initial !important; fill: initial !important; fill-opacity: initial !important; fill-rule: initial !important; filter: initial !important; flex-basis: initial !important; flex-flow: initial !important; flex-grow: initial !important; flex-line-count: initial !important; float: initial !important; flood-color: initial !important; flood-opacity: initial !important; frame-sizing: initial !important; grid: initial !important; grid-area: initial !important; height: initial !important; hyphenate-character: initial !important; hyphenate-limit-chars: initial !important; hyphens: initial !important; image-orientation: initial !important; image-rendering: initial !important; initial-letter: initial !important; inline-size: initial !important; inset-block: initial !important; inset-inline: initial !important; interactivity: initial !important; interest-delay: initial !important; interpolate-size: initial !important; isolation: initial !important; letter-spacing: initial !important; lighting-color: initial !important; line-break: initial !important; line-height: initial !important; list-style: initial !important; margin-block: initial !important; margin: initial !important; margin-inline: initial !important; margin-trim: initial !important; marker: initial !important; mask: initial !important; mask-type: initial !important; math-shift: initial !important; math-style: initial !important; max-block-size: initial !important; max-height: initial !important; max-inline-size: initial !important; max-width: initial !important; min-block-size: initial !important; min-height: initial !important; min-inline-size: initial !important; mix-blend-mode: initial !important; object-fit: initial !important; object-position: initial !important; object-view-box: initial !important; offset: initial !important; opacity: initial !important; order: initial !important; orphans: initial !important; outline: initial !important; outline-offset: initial !important; overflow-anchor: initial !important; overflow-block: initial !important; overflow-clip-margin: initial !important; overflow-inline: initial !important; overflow-wrap: initial !important; overlay: initial !important; overscroll-behavior-block: initial !important; overscroll-behavior-inline: initial !important; overscroll-behavior: initial !important; padding-block: initial !important; padding-left: initial !important; padding-right: initial !important; page: initial !important; page-margin-safety: initial !important; page-orientation: initial !important; paint-order: initial !important; perspective: initial !important; perspective-origin: initial !important; pointer-events: initial !important; position-try: initial !important; position-visibility: initial !important; print-color-adjust: initial !important; quotes: initial !important; r: initial !important; reading-flow: initial !important; reading-order: initial !important; resize: initial !important; rotate: initial !important; ruby-align: initial !important; ruby-overhang: initial !important; ruby-position: initial !important; rule-overlap: initial !important; rx: initial !important; ry: initial !important; scale: initial !important; scroll-axis-lock: initial !important; scroll-behavior: initial !important; scroll-initial-target: initial !important; scroll-margin-block: initial !important; scroll-margin: initial !important; scroll-margin-inline: initial !important; scroll-marker-group: initial !important; scroll-padding-block: initial !important; scroll-padding: initial !important; scroll-padding-inline: initial !important; scroll-snap-align: initial !important; scroll-snap-stop: initial !important; scroll-snap-type: initial !important; scroll-target-group: initial !important; scroll-timeline: initial !important; scrollbar-color: initial !important; scrollbar-gutter: initial !important; scrollbar-width: initial !important; shape-image-threshold: initial !important; shape-margin: initial !important; shape-outside: initial !important; shape-rendering: initial !important; size: initial !important; speak: initial !important; stop-color: initial !important; stop-opacity: initial !important; stroke: initial !important; stroke-dasharray: initial !important; stroke-dashoffset: initial !important; stroke-linecap: initial !important; stroke-linejoin: initial !important; stroke-miterlimit: initial !important; stroke-opacity: initial !important; stroke-width: initial !important; tab-size: initial !important; table-layout: initial !important; text-align-last: initial !important; text-anchor: initial !important; text-autospace: initial !important; text-box: initial !important; text-combine-upright: initial !important; text-decoration-inset: initial !important; text-decoration-skip-ink: initial !important; text-emphasis: initial !important; text-emphasis-position: initial !important; text-fit: initial !important; text-indent: initial !important; text-justify: initial !important; text-shadow: initial !important; text-transform: initial !important; text-underline-offset: initial !important; text-underline-position: initial !important; text-wrap: nowrap !important; timeline-scope: initial !important; timeline-trigger: initial !important; touch-action: initial !important; transform: initial !important; transform-box: initial !important; transform-origin: initial !important; transform-style: initial !important; transition: initial !important; translate: initial !important; trigger-scope: initial !important; user-select: initial !important; vector-effect: initial !important; vertical-align: initial !important; view-timeline: initial !important; view-transition-class: initial !important; view-transition-group: initial !important; view-transition-name: initial !important; view-transition-scope: initial !important; border-spacing: initial !important; -webkit-box-align: initial !important; -webkit-box-decoration-break: initial !important; -webkit-box-direction: initial !important; -webkit-box-flex: initial !important; -webkit-box-ordinal-group: initial !important; -webkit-box-orient: initial !important; -webkit-box-pack: initial !important; -webkit-box-reflect: initial !important; -webkit-line-break: initial !important; -webkit-line-clamp: initial !important; -webkit-mask-box-image: initial !important; -webkit-rtl-ordering: initial !important; -webkit-ruby-position: initial !important; -webkit-tap-highlight-color: initial !important; -webkit-text-combine: initial !important; -webkit-text-decorations-in-effect: initial !important; -webkit-text-security: initial !important; -webkit-text-stroke: initial !important; -webkit-user-drag: initial !important; widows: initial !important; will-change: initial !important; window-drag: initial !important; word-break: initial !important; word-spacing: initial !important; x: initial !important; y: initial !important; z-index: initial !important; -webkit-text-fill-color: unset !important; color: rgb(60, 64, 67) !important; cursor: inherit !important; direction: inherit !important; font-family: inherit !important; font-size: 18px !important; font-weight: inherit !important; text-align: inherit !important; text-orientation: inherit !important; visibility: inherit !important; writing-mode: inherit !important; padding-bottom: 14px !important; padding-inline: 5px 10px !important; padding-top: 14px !important; width: auto !important; white-space-collapse: collapse !important; overflow: hidden !important; text-overflow: ellipsis !important; flex-shrink: 1 !important; min-width: 0px !important; text-decoration: underline !important;">Browse Reference</span>
+  (Session info: chrome=158.0.8127.37)
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d087a47cf1d5877a3196f9f9ba019bdf, clickElement {id=f.80A335B80B19BE5EF45DBC0F958FA2A3.d.BA504F8CBC40DD118FDFF8367BD410C0.e.1794}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\NAREND~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63161}, goog:processID: 24688, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63161/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (d087a47cf1d5877a3196f9f9ba019bdf)] -> xpath: //button[normalize-space()='Create Account']]
+Session ID: d087a47cf1d5877a3196f9f9ba019bdf
+23:12:48.441 [main] DEBUG testCase.Account_Creation - Debug logs: 
+org.openqa.selenium.ElementClickInterceptedException: element click intercepted: Element <button type="submit" data-qa="create-account" class="btn btn-default">...</button> is not clickable at point (360, 354). Other element would receive the click: <span title="..." style="color-scheme: initial !important; forced-color-adjust: initial !important; math-depth: initial !important; position: initial !important; position-anchor: initial !important; text-size-adjust: initial !important; appearance: initial !important; font-feature-settings: initial !important; font-kerning: initial !important; font-language-override: initial !important; font-optical-sizing: initial !important; font-palette: initial !important; font-size-adjust: initial !important; font-stretch: initial !important; font-style: initial !important; font-synthesis: initial !important; font-variant: initial !important; font-variation-settings: initial !important; position-area: initial !important; text-rendering: initial !important; text-spacing-trim: initial !important; -webkit-font-smoothing: initial !important; -webkit-locale: initial !important; -webkit-text-orientation: initial !important; -webkit-writing-mode: initial !important; zoom: initial !important; accent-color: initial !important; place-content: initial !important; place-items: initial !important; place-self: initial !important; alignment-baseline: initial !important; anchor-name: initial !important; anchor-scope: initial !important; animation-composition: initial !important; animation: initial !important; animation-trigger: initial !important; app-region: initial !important; aspect-ratio: initial !important; backdrop-filter: initial !important; backface-visibility: initial !important; background: initial !important; background-blend-mode: initial !important; baseline-shift: initial !important; baseline-source: initial !important; block-size: initial !important; border-block: initial !important; border: initial !important; border-radius: initial !important; border-collapse: initial !important; border-end-end-radius: initial !important; border-end-start-radius: initial !important; border-inline: initial !important; border-shape: initial !important; border-start-end-radius: initial !important; border-start-start-radius: initial !important; inset: initial !important; box-decoration-break: initial !important; box-shadow: initial !important; box-sizing: initial !important; break-after: initial !important; break-before: initial !important; break-inside: initial !important; buffered-rendering: initial !important; caption-side: initial !important; caret-animation: initial !important; caret-color: initial !important; caret-shape: initial !important; clear: initial !important; clip: initial !important; clip-path: initial !important; clip-rule: initial !important; color-interpolation: initial !important; color-interpolation-filters: initial !important; color-rendering: initial !important; columns: initial !important; column-fill: initial !important; gap: initial !important; rule-break: initial !important; rule: initial !important; rule-inset: initial !important; rule-visibility-items: initial !important; column-span: initial !important; contain: initial !important; contain-intrinsic-block-size: initial !important; contain-intrinsic-size: initial !important; contain-intrinsic-inline-size: initial !important; container: initial !important; content: initial !important; content-visibility: initial !important; corner-shape: initial !important; corner-block-end-shape: initial !important; corner-block-start-shape: initial !important; counter-increment: initial !important; counter-reset: initial !important; counter-set: initial !important; cx: initial !important; cy: initial !important; d: initial !important; display: initial !important; dominant-baseline: initial !important; dynamic-range-limit: initial !important; empty-cells: initial !important; field-sizing: initial !important; fill: initial !important; fill-opacity: initial !important; fill-rule: initial !important; filter: initial !important; flex-basis: initial !important; flex-flow: initial !important; flex-grow: initial !important; flex-line-count: initial !important; float: initial !important; flood-color: initial !important; flood-opacity: initial !important; frame-sizing: initial !important; grid: initial !important; grid-area: initial !important; height: initial !important; hyphenate-character: initial !important; hyphenate-limit-chars: initial !important; hyphens: initial !important; image-orientation: initial !important; image-rendering: initial !important; initial-letter: initial !important; inline-size: initial !important; inset-block: initial !important; inset-inline: initial !important; interactivity: initial !important; interest-delay: initial !important; interpolate-size: initial !important; isolation: initial !important; letter-spacing: initial !important; lighting-color: initial !important; line-break: initial !important; line-height: initial !important; list-style: initial !important; margin-block: initial !important; margin: initial !important; margin-inline: initial !important; margin-trim: initial !important; marker: initial !important; mask: initial !important; mask-type: initial !important; math-shift: initial !important; math-style: initial !important; max-block-size: initial !important; max-height: initial !important; max-inline-size: initial !important; max-width: initial !important; min-block-size: initial !important; min-height: initial !important; min-inline-size: initial !important; mix-blend-mode: initial !important; object-fit: initial !important; object-position: initial !important; object-view-box: initial !important; offset: initial !important; opacity: initial !important; order: initial !important; orphans: initial !important; outline: initial !important; outline-offset: initial !important; overflow-anchor: initial !important; overflow-block: initial !important; overflow-clip-margin: initial !important; overflow-inline: initial !important; overflow-wrap: initial !important; overlay: initial !important; overscroll-behavior-block: initial !important; overscroll-behavior-inline: initial !important; overscroll-behavior: initial !important; padding-block: initial !important; padding-left: initial !important; padding-right: initial !important; page: initial !important; page-margin-safety: initial !important; page-orientation: initial !important; paint-order: initial !important; perspective: initial !important; perspective-origin: initial !important; pointer-events: initial !important; position-try: initial !important; position-visibility: initial !important; print-color-adjust: initial !important; quotes: initial !important; r: initial !important; reading-flow: initial !important; reading-order: initial !important; resize: initial !important; rotate: initial !important; ruby-align: initial !important; ruby-overhang: initial !important; ruby-position: initial !important; rule-overlap: initial !important; rx: initial !important; ry: initial !important; scale: initial !important; scroll-axis-lock: initial !important; scroll-behavior: initial !important; scroll-initial-target: initial !important; scroll-margin-block: initial !important; scroll-margin: initial !important; scroll-margin-inline: initial !important; scroll-marker-group: initial !important; scroll-padding-block: initial !important; scroll-padding: initial !important; scroll-padding-inline: initial !important; scroll-snap-align: initial !important; scroll-snap-stop: initial !important; scroll-snap-type: initial !important; scroll-target-group: initial !important; scroll-timeline: initial !important; scrollbar-color: initial !important; scrollbar-gutter: initial !important; scrollbar-width: initial !important; shape-image-threshold: initial !important; shape-margin: initial !important; shape-outside: initial !important; shape-rendering: initial !important; size: initial !important; speak: initial !important; stop-color: initial !important; stop-opacity: initial !important; stroke: initial !important; stroke-dasharray: initial !important; stroke-dashoffset: initial !important; stroke-linecap: initial !important; stroke-linejoin: initial !important; stroke-miterlimit: initial !important; stroke-opacity: initial !important; stroke-width: initial !important; tab-size: initial !important; table-layout: initial !important; text-align-last: initial !important; text-anchor: initial !important; text-autospace: initial !important; text-box: initial !important; text-combine-upright: initial !important; text-decoration-inset: initial !important; text-decoration-skip-ink: initial !important; text-emphasis: initial !important; text-emphasis-position: initial !important; text-fit: initial !important; text-indent: initial !important; text-justify: initial !important; text-shadow: initial !important; text-transform: initial !important; text-underline-offset: initial !important; text-underline-position: initial !important; text-wrap: nowrap !important; timeline-scope: initial !important; timeline-trigger: initial !important; touch-action: initial !important; transform: initial !important; transform-box: initial !important; transform-origin: initial !important; transform-style: initial !important; transition: initial !important; translate: initial !important; trigger-scope: initial !important; user-select: initial !important; vector-effect: initial !important; vertical-align: initial !important; view-timeline: initial !important; view-transition-class: initial !important; view-transition-group: initial !important; view-transition-name: initial !important; view-transition-scope: initial !important; border-spacing: initial !important; -webkit-box-align: initial !important; -webkit-box-decoration-break: initial !important; -webkit-box-direction: initial !important; -webkit-box-flex: initial !important; -webkit-box-ordinal-group: initial !important; -webkit-box-orient: initial !important; -webkit-box-pack: initial !important; -webkit-box-reflect: initial !important; -webkit-line-break: initial !important; -webkit-line-clamp: initial !important; -webkit-mask-box-image: initial !important; -webkit-rtl-ordering: initial !important; -webkit-ruby-position: initial !important; -webkit-tap-highlight-color: initial !important; -webkit-text-combine: initial !important; -webkit-text-decorations-in-effect: initial !important; -webkit-text-security: initial !important; -webkit-text-stroke: initial !important; -webkit-user-drag: initial !important; widows: initial !important; will-change: initial !important; window-drag: initial !important; word-break: initial !important; word-spacing: initial !important; x: initial !important; y: initial !important; z-index: initial !important; -webkit-text-fill-color: unset !important; color: rgb(60, 64, 67) !important; cursor: inherit !important; direction: inherit !important; font-family: inherit !important; font-size: 18px !important; font-weight: inherit !important; text-align: inherit !important; text-orientation: inherit !important; visibility: inherit !important; writing-mode: inherit !important; padding-bottom: 14px !important; padding-inline: 5px 10px !important; padding-top: 14px !important; width: auto !important; white-space-collapse: collapse !important; overflow: hidden !important; text-overflow: ellipsis !important; flex-shrink: 1 !important; min-width: 0px !important; text-decoration: underline !important;">Browse Reference</span>
+  (Session info: chrome=158.0.8127.37)
+Build info: version: '4.46.0', revision: 'df5a634 df5a6341cbb5f8f06b836bd595752775627c80dc'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d087a47cf1d5877a3196f9f9ba019bdf, clickElement {id=f.80A335B80B19BE5EF45DBC0F958FA2A3.d.BA504F8CBC40DD118FDFF8367BD410C0.e.1794}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 158.0.8127.37, chrome: {chromedriverVersion: 158.0.8127.88 (0cefb18236a2..., userDataDir: C:\Users\NAREND~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63161}, goog:processID: 24688, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63161/devtoo..., se:cdpVersion: 158.0.8127.37, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10...., webauthn:extension:cmtgKey: true, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (d087a47cf1d5877a3196f9f9ba019bdf)] -> xpath: //button[normalize-space()='Create Account']]
+Session ID: d087a47cf1d5877a3196f9f9ba019bdf
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:143)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:217)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:626)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:225)
+	at org.openqa.selenium.remote.RemoteWebElement.click(RemoteWebElement.java:79)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy29.click(Unknown Source)
+	at pageObject.SignUpForm.clickCreateAccount(SignUpForm.java:163)
+	at testCase.Account_Creation.verify_Account_Created(Account_Creation.java:93)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+23:12:48.814 [main] INFO  testCase.Account_Creation - Browser Closed
+23:42:28.503 [main] INFO  testCase.Account_Creation - Navigated to Automation Exercise Website
+23:42:28.571 [main] INFO  testCase.Account_Creation - ********** Starting verify_Account_Created Test **********
+23:42:28.625 [main] INFO  testCase.Account_Creation - Browser Launched
+23:42:30.873 [main] INFO  testCase.Account_Creation - Clicked on SignUp/Login button
+23:42:30.876 [main] INFO  testCase.Account_Creation - SignUp/Login Page Opened
+23:42:30.876 [main] INFO  testCase.Account_Creation - Providing User details for SignUp
+23:42:31.119 [main] INFO  testCase.Account_Creation - Entered Name in SignUp Form
+23:42:31.236 [main] INFO  testCase.Account_Creation - Entered Email in SignUp Form
+23:42:33.214 [main] INFO  testCase.Account_Creation - Clicked on SignUp button
+23:42:33.218 [main] INFO  testCase.Account_Creation - SignUp Form Opened
+23:42:33.419 [main] INFO  testCase.Account_Creation - Clicked on Mrs Radio Button
+23:42:33.518 [main] INFO  testCase.Account_Creation - Entered Password in SignUp Form
+23:42:33.875 [main] INFO  testCase.Account_Creation - Selected Day in SignUp Form
+23:42:34.014 [main] INFO  testCase.Account_Creation - Selected Month in SignUp Form
+23:42:34.419 [main] INFO  testCase.Account_Creation - Selected Year in SignUp Form
+23:42:39.532 [main] INFO  testCase.Account_Creation - Clicked on Newsletter Checkbox
+23:42:39.619 [main] INFO  testCase.Account_Creation - Clicked on Offers Checkbox
+23:42:39.756 [main] INFO  testCase.Account_Creation - Entered First Name in SignUp Form
+23:42:39.840 [main] INFO  testCase.Account_Creation - Entered Last Name in SignUp Form
+23:42:39.924 [main] INFO  testCase.Account_Creation - Entered Company in SignUp Form
+23:42:40.026 [main] INFO  testCase.Account_Creation - Entered Address1 in SignUp Form
+23:42:40.136 [main] INFO  testCase.Account_Creation - Entered Address2 in SignUp Form
+23:42:45.574 [main] INFO  testCase.Account_Creation - Selected Country in SignUp Form
+23:42:45.682 [main] INFO  testCase.Account_Creation - Entered State in SignUp Form
+23:42:45.796 [main] INFO  testCase.Account_Creation - Entered City in SignUp Form
+23:42:45.904 [main] INFO  testCase.Account_Creation - Entered Zipcode in SignUp Form
+23:42:46.019 [main] INFO  testCase.Account_Creation - Entered Mobile Number in SignUp Form
+23:42:49.383 [main] INFO  testCase.Account_Creation - Clicked on Create Account button
+23:42:49.423 [main] INFO  testCase.Account_Creation - Account Created Text: ACCOUNT CREATED!
+23:42:49.424 [main] INFO  testCase.Account_Creation - ********** Finished_Account_Creation **********
+23:42:49.472 [main] INFO  testCase.Account_Creation - Account Created Text Verified
+23:42:51.581 [main] INFO  testCase.Account_Creation - Clicked on Continue button
+23:42:51.581 [main] INFO  testCase.Account_Creation - ********** Finished verify_Account_Created Test **********
+23:42:52.163 [main] INFO  testCase.Account_Creation - Browser Closed
+23:43:57.040 [main] INFO  testCase.Account_Creation - Navigated to Automation Exercise Website
+23:43:57.077 [main] INFO  testCase.Account_Creation - ********** Starting verify_Account_Created Test **********
+23:43:57.112 [main] INFO  testCase.Account_Creation - Browser Launched
+23:43:59.018 [main] INFO  testCase.Account_Creation - Clicked on SignUp/Login button
+23:43:59.022 [main] INFO  testCase.Account_Creation - SignUp/Login Page Opened
+23:43:59.022 [main] INFO  testCase.Account_Creation - Providing User details for SignUp
+23:43:59.209 [main] INFO  testCase.Account_Creation - Entered Name in SignUp Form
+23:43:59.332 [main] INFO  testCase.Account_Creation - Entered Email in SignUp Form
+23:44:01.065 [main] INFO  testCase.Account_Creation - Clicked on SignUp button
+23:44:01.074 [main] INFO  testCase.Account_Creation - SignUp Form Opened
+23:44:01.247 [main] INFO  testCase.Account_Creation - Clicked on Mrs Radio Button
+23:44:01.371 [main] INFO  testCase.Account_Creation - Entered Password in SignUp Form
+23:44:01.776 [main] INFO  testCase.Account_Creation - Selected Day in SignUp Form
+23:44:01.946 [main] INFO  testCase.Account_Creation - Selected Month in SignUp Form
+23:44:02.394 [main] INFO  testCase.Account_Creation - Selected Year in SignUp Form
+23:44:07.554 [main] INFO  testCase.Account_Creation - Clicked on Newsletter Checkbox
+23:44:07.650 [main] INFO  testCase.Account_Creation - Clicked on Offers Checkbox
+23:44:07.747 [main] INFO  testCase.Account_Creation - Entered First Name in SignUp Form
+23:44:07.870 [main] INFO  testCase.Account_Creation - Entered Last Name in SignUp Form
+23:44:07.972 [main] INFO  testCase.Account_Creation - Entered Company in SignUp Form
+23:44:08.073 [main] INFO  testCase.Account_Creation - Entered Address1 in SignUp Form
+23:44:08.163 [main] INFO  testCase.Account_Creation - Entered Address2 in SignUp Form
+23:44:13.509 [main] INFO  testCase.Account_Creation - Selected Country in SignUp Form
+23:44:13.632 [main] INFO  testCase.Account_Creation - Entered State in SignUp Form
+23:44:13.736 [main] INFO  testCase.Account_Creation - Entered City in SignUp Form
+23:44:13.842 [main] INFO  testCase.Account_Creation - Entered Zipcode in SignUp Form
+23:44:13.944 [main] INFO  testCase.Account_Creation - Entered Mobile Number in SignUp Form
+23:44:16.942 [main] INFO  testCase.Account_Creation - Clicked on Create Account button
+23:44:16.984 [main] INFO  testCase.Account_Creation - Account Created Text: ACCOUNT CREATED!
+23:44:16.984 [main] INFO  testCase.Account_Creation - ********** Finished_Account_Creation **********
+23:44:17.019 [main] INFO  testCase.Account_Creation - Account Created Text Verified
+23:44:19.027 [main] INFO  testCase.Account_Creation - Clicked on Continue button
+23:44:19.027 [main] INFO  testCase.Account_Creation - ********** Finished verify_Account_Created Test **********
+23:44:19.350 [main] INFO  testCase.Account_Creation - Browser Closed
+23:45:32.544 [main] INFO  testCase.Account_Creation - Navigated to Automation Exercise Website
+23:45:32.729 [main] INFO  testCase.Account_Creation - ********** Starting verify_Account_Created Test **********
+23:45:32.830 [main] INFO  testCase.Account_Creation - Browser Launched
+23:45:34.985 [main] INFO  testCase.Account_Creation - Clicked on SignUp/Login button
+23:45:34.991 [main] INFO  testCase.Account_Creation - SignUp/Login Page Opened
+23:45:34.991 [main] INFO  testCase.Account_Creation - Providing User details for SignUp
+23:45:35.248 [main] INFO  testCase.Account_Creation - Entered Name in SignUp Form
+23:45:35.429 [main] INFO  testCase.Account_Creation - Entered Email in SignUp Form
+23:45:36.437 [main] INFO  testCase.Account_Creation - Clicked on SignUp button
+23:45:36.450 [main] INFO  testCase.Account_Creation - SignUp Form Opened
